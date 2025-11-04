@@ -1,0 +1,2 @@
+This folder includes the universal extraction prompt.
+Paste into any LLM to convert it into a document extraction engine.
